@@ -1,8 +1,5 @@
 {
   "ids": {
-    "bias-1795614093325-range / attentiste": 1795643657979,
-    "bias-1795650683301-range / attentiste": 1795665365447,
-    "bias-1795650683820-range / attentiste": 1795665365860,
     "bias-1795672042393-achat sur replis": 1795700120885,
     "bias-1795672044236-vente sur rebonds": 1795700122947,
     "bias-1795715823147-achat sur replis": 1795733251957,
@@ -49,6 +46,7 @@
     "bias-1796804453814-achat sur replis": 1796840007235,
     "bias-1796804454430-achat sur replis": 1796840007607,
     "bias-1796804454972-range / attentiste": 1796840008165,
-    "bias-1796804455584-achat sur replis": 1796840008720
+    "bias-1796804455584-achat sur replis": 1796840008720,
+    "bias-1796867590814-vente sur rebonds": 1796888900127
   }
 }
