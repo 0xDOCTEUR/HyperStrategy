@@ -5,44 +5,6 @@
       {
         "coin": "BTC",
         "interval": "4h",
-        "at": 1796014467279,
-        "price": 60284,
-        "bias": "achat sur replis",
-        "bullScore": 4,
-        "rsiNow": 52.55643800341119,
-        "goldenCross": false,
-        "deathCross": true,
-        "above50": true,
-        "above200": false,
-        "levels": {
-          "S1": 58822.91428571429,
-          "S2": 55900.74285714286,
-          "S3": 51517.485714285714,
-          "R1": 81960.75,
-          "R2": 85047.5,
-          "R3": 87139.8
-        },
-        "long": {
-          "entryLow": 58822.91428571429,
-          "entryHigh": 59025.84285714286,
-          "tp1": 81960.75,
-          "tp2": 85047.5,
-          "tp3": 87139.8,
-          "stop": 55900.74285714286
-        },
-        "short": {
-          "entryLow": 81681.058875,
-          "entryHigh": 82210.941125,
-          "tp1": 58822.91428571429,
-          "tp2": 55900.74285714286,
-          "tp3": 51517.485714285714,
-          "stop": 85047.5
-        },
-        "summary": "60,284 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
-      },
-      {
-        "coin": "BTC",
-        "interval": "4h",
         "at": 1796070974051,
         "price": 58117,
         "bias": "vente sur rebonds",
@@ -1521,47 +1483,47 @@
           "stop": 83240.25
         },
         "summary": "47,153 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
+      },
+      {
+        "coin": "BTC",
+        "interval": "4h",
+        "at": 1797734473059,
+        "price": 46713,
+        "bias": "achat sur replis",
+        "bullScore": 4,
+        "rsiNow": 56.13391911499646,
+        "goldenCross": false,
+        "deathCross": true,
+        "above50": true,
+        "above200": false,
+        "levels": {
+          "S1": 45114.72857142857,
+          "S2": 41918.18571428571,
+          "S3": 37123.37142857142,
+          "R1": 61297,
+          "R2": 83240.25,
+          "R3": 84268.25
+        },
+        "long": {
+          "entryLow": 45114.72857142857,
+          "entryHigh": 45336.71071428571,
+          "tp1": 61297,
+          "tp2": 83240.25,
+          "tp3": 84268.25,
+          "stop": 41918.18571428571
+        },
+        "short": {
+          "entryLow": 60846.81071428571,
+          "entryHigh": 61776.18928571429,
+          "tp1": 45114.72857142857,
+          "tp2": 41918.18571428571,
+          "tp3": 37123.37142857142,
+          "stop": 83240.25
+        },
+        "summary": "46,713 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
       }
     ],
     "ETH::4h": [
-      {
-        "coin": "ETH",
-        "interval": "4h",
-        "at": 1796014467698,
-        "price": 1677.7,
-        "bias": "vente sur rebonds",
-        "bullScore": 2,
-        "rsiNow": 52.47871368288941,
-        "goldenCross": false,
-        "deathCross": true,
-        "above50": false,
-        "above200": false,
-        "levels": {
-          "S1": 1633.6514285714286,
-          "S2": 1545.5542857142857,
-          "S3": 1413.4085714285713,
-          "R1": 1721.9499999999998,
-          "R2": 2523.1400000000003,
-          "R3": 2742.875
-        },
-        "long": {
-          "entryLow": 1633.6514285714286,
-          "entryHigh": 1639.7692857142858,
-          "tp1": 1721.9499999999998,
-          "tp2": 2523.1400000000003,
-          "tp3": 2742.875,
-          "stop": 1545.5542857142857
-        },
-        "short": {
-          "entryLow": 1711.6292857142857,
-          "entryHigh": 1732.2707142857141,
-          "tp1": 1633.6514285714286,
-          "tp2": 1545.5542857142857,
-          "tp3": 1413.4085714285713,
-          "stop": 2523.1400000000003
-        },
-        "summary": "1,678 sous pression face aux moyennes. Structure plutôt baissière. Biais : vente sur rebonds sous R1. Achat seulement si reprise nette au-dessus de R1."
-      },
       {
         "coin": "ETH",
         "interval": "4h",
@@ -3043,47 +3005,47 @@
           "stop": 2523.175
         },
         "summary": "1,561 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
-      }
-    ],
-    "SOL::4h": [
+      },
       {
-        "coin": "SOL",
+        "coin": "ETH",
         "interval": "4h",
-        "at": 1796014468363,
-        "price": 71.846,
+        "at": 1797734473544,
+        "price": 1552.3,
         "bias": "achat sur replis",
         "bullScore": 4,
-        "rsiNow": 54.449091937828875,
+        "rsiNow": 62.839522652611876,
         "goldenCross": false,
         "deathCross": true,
         "above50": true,
         "above200": false,
         "levels": {
-          "S1": 69.73742857142858,
-          "S2": 65.52028571428572,
-          "S3": 59.194571428571436,
-          "R1": 102.85666666666667,
-          "R2": 105.03666666666668,
-          "R3": 121.95333333333333
+          "S1": 1484.452857142857,
+          "S2": 1348.7585714285713,
+          "S3": 1145.2171428571423,
+          "R1": 1723.1666666666667,
+          "R2": 2523.175,
+          "R3": 2738.05
         },
         "long": {
-          "entryLow": 69.73742857142858,
-          "entryHigh": 70.03028571428572,
-          "tp1": 102.85666666666667,
-          "tp2": 105.03666666666668,
-          "tp3": 121.95333333333333,
-          "stop": 65.52028571428572
+          "entryLow": 1484.452857142857,
+          "entryHigh": 1493.8760714285713,
+          "tp1": 1723.1666666666667,
+          "tp2": 2523.175,
+          "tp3": 2738.05,
+          "stop": 1348.7585714285713
         },
         "short": {
-          "entryLow": 102.52428571428571,
-          "entryHigh": 103.3457142857143,
-          "tp1": 69.73742857142858,
-          "tp2": 65.52028571428572,
-          "tp3": 59.194571428571436,
-          "stop": 105.03666666666668
+          "entryLow": 1709.6460714285713,
+          "entryHigh": 1734.2539285714286,
+          "tp1": 1484.452857142857,
+          "tp2": 1348.7585714285713,
+          "tp3": 1145.2171428571423,
+          "stop": 2523.175
         },
-        "summary": "71.85 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
-      },
+        "summary": "1,552 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
+      }
+    ],
+    "SOL::4h": [
       {
         "coin": "SOL",
         "interval": "4h",
@@ -4565,47 +4527,47 @@
           "stop": 108.69333333333333
         },
         "summary": "60.21 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
-      }
-    ],
-    "HYPE::4h": [
+      },
       {
-        "coin": "HYPE",
+        "coin": "SOL",
         "interval": "4h",
-        "at": 1796014469028,
-        "price": 67.203,
+        "at": 1797734474284,
+        "price": 59.641,
         "bias": "achat sur replis",
         "bullScore": 4,
-        "rsiNow": 67.28148304926083,
+        "rsiNow": 60.825852260442446,
         "goldenCross": false,
         "deathCross": true,
         "above50": true,
         "above200": false,
         "levels": {
-          "S1": 64.13477142857143,
-          "S2": 57.99831428571429,
-          "S3": 48.79362857142857,
-          "R1": 80.3175,
-          "R2": 82.47675,
-          "R3": 88.44925
+          "S1": 57.24892857142857,
+          "S2": 52.46478571428572,
+          "S3": 45.28857142857143,
+          "R1": 102.85666666666667,
+          "R2": 108.69333333333333,
+          "R3": 122.15
         },
         "long": {
-          "entryLow": 64.13477142857143,
-          "entryHigh": 64.56091428571429,
-          "tp1": 80.3175,
-          "tp2": 82.47675,
-          "tp3": 88.44925,
-          "stop": 57.99831428571429
+          "entryLow": 57.24892857142857,
+          "entryHigh": 57.581160714285716,
+          "tp1": 102.85666666666667,
+          "tp2": 108.69333333333333,
+          "tp3": 122.15,
+          "stop": 52.46478571428572
         },
         "short": {
-          "entryLow": 79.31931428571428,
-          "entryHigh": 81.03068571428572,
-          "tp1": 64.13477142857143,
-          "tp2": 57.99831428571429,
-          "tp3": 48.79362857142857,
-          "stop": 82.47675
+          "entryLow": 102.50066071428571,
+          "entryHigh": 103.36933928571429,
+          "tp1": 57.24892857142857,
+          "tp2": 52.46478571428572,
+          "tp3": 45.28857142857143,
+          "stop": 108.69333333333333
         },
-        "summary": "67.20 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
-      },
+        "summary": "59.64 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
+      }
+    ],
+    "HYPE::4h": [
       {
         "coin": "HYPE",
         "interval": "4h",
@@ -6087,6 +6049,44 @@
           "stop": 69.625
         },
         "summary": "66.53 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
+      },
+      {
+        "coin": "HYPE",
+        "interval": "4h",
+        "at": 1797734474997,
+        "price": 66.432,
+        "bias": "achat sur replis",
+        "bullScore": 5,
+        "rsiNow": 60.38664816130377,
+        "goldenCross": false,
+        "deathCross": true,
+        "above50": true,
+        "above200": true,
+        "levels": {
+          "S1": 63.993514285714284,
+          "S2": 59.11654285714285,
+          "S3": 51.80108571428571,
+          "R1": 66.96375,
+          "R2": 69.625,
+          "R3": 80.16499999999999
+        },
+        "long": {
+          "entryLow": 63.993514285714284,
+          "entryHigh": 64.33219285714286,
+          "tp1": 66.96375,
+          "tp2": 69.625,
+          "tp3": 80.16499999999999,
+          "stop": 59.11654285714285
+        },
+        "short": {
+          "entryLow": 66.58979285714287,
+          "entryHigh": 67.43820714285714,
+          "tp1": 63.993514285714284,
+          "tp2": 59.11654285714285,
+          "tp3": 51.80108571428571,
+          "stop": 69.625
+        },
+        "summary": "66.43 tient au-dessus de la pile de moyennes. Structure plutôt haussière. Biais : achat sur replis vers S1. Vente seulement sur rejet de R1."
       }
     ]
   }
